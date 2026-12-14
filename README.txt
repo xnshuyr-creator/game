@@ -1,0 +1,5 @@
+XNS THE IMPOSTOR — prototype
+Install Python 3.10+, then pip install -r requirements.txt and python server.py.
+Open http://localhost:8080. Friends need a reachable server address and port 8080, or an HTTPS reverse proxy. Voice requires HTTPS (except localhost). Four players minimum. Create a room and share the code. WASD/arrows or touch buttons. Walk to green stations and press Mission. Cafeteria center or body nearby allows meeting. Impostors can eliminate nearby crew every 15 seconds and use vents at left/right center. Repair at top center. This is a prototype: missions are single-button interactions, oxygen and doors are status-only, map has no wall collisions, voice uses STUN only and may fail behind NAT, no skin picker or persistent server storage. Do not expose the development server publicly without production hardening. No live multiplayer test performed.
+
+Railway: Upload these files at the root of a GitHub repository, deploy that repository, use one replica, and generate a public domain. Rooms are stored in memory and reset on restart.
